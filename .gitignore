@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+gaze_data.csv
+*.h5
+.venv/
